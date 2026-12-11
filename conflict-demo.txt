@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-Title : Version C (from main)
-=======
-Title : Version B
->>>>>>> update-file
+Title : Final Resolved Version
